@@ -47,9 +47,9 @@
     border-spacing: 0px 10px;
   }
   
-  table.pub_table tr.focus {
+  /* table.pub_table tr.focus {
     background-color:lightgoldenrodyellow;
-  }
+  } */
   
   td.pub_td1 {
     height: 120px;
