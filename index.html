@@ -61,14 +61,49 @@
             During my undergraduate studies, I also spent an unforgettable year at Zhejiang University to work with
             Prof. <a href="https://www.xzhou.me/">Xiaowei Zhou</a> and Prof. <a href="https://pengsida.net/">Sida Peng</a>.
           </p>
-          <p>
-            My research centers on <span class="mark">Robotic Manipulation</span>, <span class="mark">3D Computer Vision</span>,
-            and <span class="mark">Hierarchical Embodied AI</span>, building toward generalizable robots that can perceive and
-            interact with unstructured physical environments. Currently, I focus on developing expressive, controllable
+          <!-- <p>
+            My research centers on <span class="mark">Embodied AI</span>, <span class="mark">3D Computer Vision</span>,
+            and <span class="mark">Hierarchical Embodied AI</span>, 
+            building toward generalizable robots that can perceive and interact with unstructured physical environments. 
+            Currently, I focus on developing expressive, controllable
             motor abstractions&mdash;spanning bimanual dexterous manipulation and contact-rich interaction&mdash;and bridging
             them with reasoning driven by VLM agents so that high-level planning and low-level motor skills can continually co-evolve.
             Previously, I worked on scalable 3D scene understanding and reconstruction, including 3D instance segmentation
             and metric depth estimation.
+          </p> -->
+        </section>
+        <section id="research" class="card glass">
+          <h2><span class="hi"><i class="fa-solid fa-user"></i></span>Research Interests<span class="rule"></span></h2>
+          <p>
+            My research centers on <span class="mark">Embodied AI</span> and <span class="mark">3D Computer Vision</span>,
+            <!-- and <span class="mark">Hierarchical Embodied AI</span>,  -->
+            building toward <span class="red">generalizable robots that can perceive and interact with unstructured physical environments.</span> 
+            <!-- Currently, I focus on developing expressive, controllable
+            motor abstractions&mdash;spanning bimanual dexterous manipulation and contact-rich interaction&mdash;and bridging
+            them with reasoning driven by VLM agents so that high-level planning and low-level motor skills can continually co-evolve.
+            Previously, I worked on scalable 3D scene understanding and reconstruction, including 3D instance segmentation
+            and metric depth estimation. -->
+          </p>
+          <p>
+            <span class="mark">Generalist robots must first perceive and understand unfamiliar environments.</span>
+            Coupling 2D visual priors with explicit 3D geometry yields generalizable and high-quality perception [<a href="https://arxiv.org/abs/2312.08372"><b>SAM-Graph</b></a>, <a href="https://arxiv.org/abs/2503.14483"><b>Murre</b></a>].
+          </p>
+          <p>
+            <span class="mark">Embodied intelligence thrives on hierarchical architectures.</span>
+            Instead of mapping RGB and language inputs directly to low-level actions, 
+            hierarchical systems split the problem: VLM planners break long-horizon tasks into sparse, object-centric subgoals while 
+            state-based controllers handle closed-loop execution. 
+            This division of labor alleviates the steep challenge of end-to-end visuomotor learning [<a href="https://arxiv.org/abs/2609.36171"><b>SkillWeaver</b></a>, <a href="#dexduet"><b>DexDuet</b></a>].
+          </p>
+          <p>
+            <span class="mark">Expressive motor abstractions are critical to agentic robotics.</span>
+            While VLM planners receive much of the spotlight in agentic robotics, 
+A planner is only as generalizable as the motor interface beneath it.
+By absorbing geometric and contact variations at the skill level, expressive motor policies free high-level planners to reason abstractly and find transferable solutions [<a href="#dexduet"><b>DexDuet</b></a>].
+          </p>
+          <p>
+            <span class="mark">VLM planners and motor skills should co-evolve.</span>
+            General priors from VLMs can guide skill training and refinement, while planners must also learn through physical interaction where each skill works best and how to parameterize it effectively.
           </p>
         </section>
 

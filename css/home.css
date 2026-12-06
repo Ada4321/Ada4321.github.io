@@ -214,6 +214,13 @@ p:last-child { margin: 0; }
 }
 .news time { font-size: 12.5px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
 .news b { font-weight: 600; }
+/* Same look as a bold link (dark red, semibold) but not clickable: <span class="red">…</span> */
+.red { color: var(--accent); font-weight: 600; }
+/* Paper links in Research Interests: lighter red than the default link colour. */
+#research a { color: var(--accent-2); }
+#research a:hover { color: var(--accent); }
+/* The four theme paragraphs (everything after the intro) are set a bit smaller. */
+#research p:not(:first-of-type) { font-size: 14px; line-height: 1.65; }
 
 /* Education / Experience cards */
 .orgs { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
